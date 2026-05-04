@@ -1,0 +1,489 @@
+{
+  "nodes": [
+    {
+      "file": "backend/config/database.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/jest.config.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/prisma/seed.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/prisma.config.ts",
+      "language": "TypeScript"
+    },
+    {
+      "file": "backend/server.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/_mock_/prismaClient.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/app.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/config/redisClient.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/constant/categories.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/controllers/accountController.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/controllers/advancedAnalyticsController.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/controllers/analyticsController.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/controllers/authController.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/controllers/budgetController.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/controllers/dashboardController.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/controllers/goalsController.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/controllers/reportController.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/controllers/transactionController.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/controllers/userController.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/jobs/reportScheduler.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/middleware/authMiddleware.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/middleware/cacheMiddleware.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/middleware/errorHandler.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/middleware/errorHandler.old.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/middleware/errorHandlingMiddleware.old.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/middleware/rateLimitMiddleware.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/middleware/rateLimiter.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/middleware/userMiddleware.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/middleware/validators.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/models/accountModel.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/prismaClient.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/routes/accountRoutes.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/routes/advancedAnalyticsRoutes.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/routes/aiRoutes.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/routes/analyticsRoutes.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/routes/authRoutes.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/routes/budgetRoutes.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/routes/dashboardRoutes.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/routes/goalsRoutes.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/routes/reportRoutes.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/routes/transactionRoutes.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/routes/userRoutes.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/services/aiFeedbackServices.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/services/aiServices.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/services/cacheService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/services/emailService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/services/excelGeneratorService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/services/filterService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/services/pdfGeneratorService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/services/scheduledReportService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/utils/advancedAnalyticsUtils.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/utils/analyticsUtils.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/utils/authUtils.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/utils/budgetTracker.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/utils/categorizer.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/utils/customErrors.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/utils/dashboardUtils.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/utils/dateHelper.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/utils/errorResponse.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/utils/queryBuilder.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/utils/queryOptimization.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/src/utils/responseHelper.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/test-advanced-filter.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/test-ai-feedback.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/test-ai.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/test-redis.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/helpers/testData.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/helpers/testDb.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/helpers/testServer.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/setup.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/integration/account.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/integration/analyticsUtils.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/integration/auth.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/integration/budgets.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/integration/dashboard.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/integration/goals.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/integration/health.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/integration/transaction.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/integration/user.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/unit/analyticsUtilsUnit.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/unit/authUtils.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/unit/budgetTracker.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/unit/catergorizer.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/unit/customErrors.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/unit/dashboardUtils.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/unit/dateHelper.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/unit/errorResponse.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/unit/queryBuilder.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "backend/tests/tests/unit/responseHelper.test.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/eslint.config.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/App.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/components/AccountModal.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/components/BudgetModal.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/components/DeleteConfirmModal.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/components/GoalModal.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/components/Header.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/components/MainLayout.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/components/PrivateRoute.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/components/ProgressModal.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/components/Sidebar.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/components/TransactionModal.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/context/AuthContext.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/main.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/pages/AccountsPage.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/pages/BudgetsPage.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/pages/DashboardPage.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/pages/GoalsPage.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/pages/LandingPage.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/pages/LoginPage.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/pages/RegisterPage.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/pages/ReportsPage.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/pages/TransactionsPage.jsx",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/services/accountService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/services/apiClient.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/services/authService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/services/budgetService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/services/dashboardService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/services/goalService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/services/reportService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/src/services/transactionService.js",
+      "language": "JavaScript"
+    },
+    {
+      "file": "frontend/vite.config.js",
+      "language": "JavaScript"
+    }
+  ],
+  "edges": []
+}

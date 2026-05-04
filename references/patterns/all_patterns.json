@@ -1,0 +1,27 @@
+[
+  {
+    "file_path": "/app/data/\u6240\u6709\u5bf9\u8bdd/\u4e3b\u5bf9\u8bdd/FinCopilot/backend/src/services/filterService.js",
+    "language": "JavaScript",
+    "patterns": [
+      {
+        "pattern_type": "ChainOfResponsibility",
+        "category": "Behavioral",
+        "confidence": 0.6,
+        "location": "/app/data/\u6240\u6709\u5bf9\u8bdd/\u4e3b\u5bf9\u8bdd/FinCopilot/backend/src/services/filterService.js",
+        "class_name": "FilterService",
+        "method_name": null,
+        "line_number": 9,
+        "evidence": [
+          "Class name suggests handler chain: FilterService"
+        ],
+        "related_classes": []
+      }
+    ],
+    "total_classes": 1,
+    "total_functions": 0,
+    "analysis_depth": "surface",
+    "pattern_summary": {
+      "ChainOfResponsibility": 1
+    }
+  }
+]

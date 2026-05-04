@@ -1,0 +1,85 @@
+{
+  "total_files": 10,
+  "categories": {
+    "contributing": [
+      "CONTRIBUTING.md"
+    ],
+    "overview": [
+      "DEPLOYMENT.md",
+      "DEPLOYMENT_PLAN.md",
+      "PRE_DEPLOY_CHECKLIST.md",
+      "README.md"
+    ],
+    "other": [
+      "backend/API.md",
+      "backend/TESTING.md",
+      "frontend/README.md"
+    ],
+    "architecture": [
+      "research_results/\u4e1c\u65b9\u65e5\u5347\u98ce\u9669\u8bc4\u4f30\u62a5\u544a.md",
+      "research_results/\u6cd5\u5df4\u94f6\u884c\u6311\u6218_\u7b2c4\u90e8\u5206_\u98ce\u9669\u8bc4\u4f30.md"
+    ]
+  },
+  "files": [
+    {
+      "path": "CONTRIBUTING.md",
+      "filename": "CONTRIBUTING.md",
+      "category": "contributing",
+      "size_bytes": 130
+    },
+    {
+      "path": "DEPLOYMENT.md",
+      "filename": "DEPLOYMENT.md",
+      "category": "overview",
+      "size_bytes": 449
+    },
+    {
+      "path": "DEPLOYMENT_PLAN.md",
+      "filename": "DEPLOYMENT_PLAN.md",
+      "category": "overview",
+      "size_bytes": 1757
+    },
+    {
+      "path": "PRE_DEPLOY_CHECKLIST.md",
+      "filename": "PRE_DEPLOY_CHECKLIST.md",
+      "category": "overview",
+      "size_bytes": 1081
+    },
+    {
+      "path": "README.md",
+      "filename": "README.md",
+      "category": "overview",
+      "size_bytes": 3333
+    },
+    {
+      "path": "backend/API.md",
+      "filename": "API.md",
+      "category": "other",
+      "size_bytes": 17834
+    },
+    {
+      "path": "backend/TESTING.md",
+      "filename": "TESTING.md",
+      "category": "other",
+      "size_bytes": 14442
+    },
+    {
+      "path": "frontend/README.md",
+      "filename": "README.md",
+      "category": "other",
+      "size_bytes": 1157
+    },
+    {
+      "path": "research_results/\u4e1c\u65b9\u65e5\u5347\u98ce\u9669\u8bc4\u4f30\u62a5\u544a.md",
+      "filename": "\u4e1c\u65b9\u65e5\u5347\u98ce\u9669\u8bc4\u4f30\u62a5\u544a.md",
+      "category": "architecture",
+      "size_bytes": 4454
+    },
+    {
+      "path": "research_results/\u6cd5\u5df4\u94f6\u884c\u6311\u6218_\u7b2c4\u90e8\u5206_\u98ce\u9669\u8bc4\u4f30.md",
+      "filename": "\u6cd5\u5df4\u94f6\u884c\u6311\u6218_\u7b2c4\u90e8\u5206_\u98ce\u9669\u8bc4\u4f30.md",
+      "category": "architecture",
+      "size_bytes": 17770
+    }
+  ]
+}
